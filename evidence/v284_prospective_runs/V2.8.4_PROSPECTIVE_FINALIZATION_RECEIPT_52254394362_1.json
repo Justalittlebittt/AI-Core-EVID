@@ -1,0 +1,22 @@
+{
+  "schema": "AI_CORE_EVID_V2_8_4_PROSPECTIVE_FINALIZATION_RECEIPT_V1",
+  "version": "V2.8.4",
+  "status": "FINALIZED",
+  "run_id": "52254394362_1",
+  "observation_receipt": "V2.8.4_PROSPECTIVE_OBSERVATION_RECEIPT_52254394362_1.json",
+  "observation_commit_sha": "b4998495d862ad5148a93f746e973cd4bbd622e6",
+  "authoritative_observed_at_utc": "2026-12-28T08:13:04Z",
+  "successful_observation_rows": 0,
+  "ledger_rows_before": 44,
+  "ledger_rows_appended": 0,
+  "ledger_duplicate_noops": 0,
+  "ledger_rows_after": 44,
+  "effective_positive_events": [],
+  "blocked_incomplete_positive_records": [],
+  "historical_backfill": false,
+  "same_day_eligibility_activation": false,
+  "price_or_return_data_consumed": false,
+  "setup_or_episode_authorized": false,
+  "live_authorized": false,
+  "receipt_sha256": "f27d446d4706151a9c69d25b0a1609610bbb239ace64e93a16448fca6e0d8fb0"
+}
