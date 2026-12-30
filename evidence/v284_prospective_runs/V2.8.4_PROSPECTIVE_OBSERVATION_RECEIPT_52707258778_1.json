@@ -1,0 +1,32 @@
+{
+  "schema": "AI_CORE_EVID_V2_8_4_PROSPECTIVE_OBSERVATION_RECEIPT_V1",
+  "version": "V2.8.4",
+  "status": "OBSERVATION_COMPLETE",
+  "run_id": "52707258778_1",
+  "scan_window_start": "2026-12-28",
+  "scan_window_end": "2026-12-30",
+  "overlap_calendar_days": 3,
+  "activation_commit_sha": "b43a3e8333ab1fbe943f40e781c8b2cc33960fcb",
+  "activation_committed_at_utc": "2026-09-22T06:34:38Z",
+  "authoritative_observation_time": "GitHub committed_at of the commit that first adds this receipt",
+  "existing_ledger_rows_before_scan": 44,
+  "candidate_rows": 6,
+  "already_observed_candidate_rows": 0,
+  "unseen_candidate_rows": 6,
+  "triage_skipped_count": 0,
+  "materialization_attempted_count": 6,
+  "successful_filings": 6,
+  "blocked_filings": 0,
+  "classification_states": {
+    "NOT_ESTABLISHED": 6
+  },
+  "results_file": "V2.8.4_PROSPECTIVE_OBSERVATION_RESULTS_52707258778_1.csv",
+  "results_file_sha256": "956864bd149fbc694f8cf0b539ec925d493a6d3430a06bd95ca55c9ad76b7d39",
+  "historical_diagnostic_rows_promoted": 0,
+  "prospective_backfill": false,
+  "same_day_eligibility_activation": false,
+  "price_or_return_data_consumed": false,
+  "setup_or_episode_authorized": false,
+  "live_authorized": false,
+  "receipt_sha256": "a5c8215efcb3d8e1fc993fcb764ea7a90e9dc399cb091cdadb64d239b71a14d7"
+}
